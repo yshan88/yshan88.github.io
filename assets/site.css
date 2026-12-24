@@ -165,3 +165,28 @@ nav a:hover, nav a[aria-current="page"] { color: var(--blue); border-color: var(
   .filters label:first-child { grid-column: 1 / -1; }
   .paper-row, .project-row, .term-row { grid-template-columns: 1fr; gap: .3rem; }
 }
+
+/* People profile updates */
+.person-info { min-width: 0; }
+.person-photo-empty { min-height: 6.25rem; background: var(--paper); border: 1px solid var(--line); }
+.person-employer { font-weight: 600; }
+
+/* Latest news on the home page */
+.latest-news-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.latest-news-card { border: 1px solid var(--line); border-radius: .45rem; overflow: hidden; background: var(--white); }
+.latest-news-media { display: block; background: var(--paper); }
+.latest-news-media img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 38%; }
+.latest-news-note { display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 16 / 10; padding: 1.5rem; background: var(--navy); color: var(--white); }
+.latest-news-note > span { font-size: .8rem; letter-spacing: .09em; color: var(--accent); font-weight: 700; }
+.latest-news-note strong { font-size: clamp(1.6rem, 2.5vw, 2.25rem); line-height: 1.13; letter-spacing: -.035em; }
+.latest-news-copy { padding: 1.3rem; }
+.latest-news-copy time { color: var(--blue); font-size: .85rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.latest-news-copy h3 { margin-top: .45rem; font-size: 1.15rem; line-height: 1.35; }
+.latest-news-copy h3 a { text-decoration: none; color: var(--ink); }
+.latest-news-copy h3 a:hover { color: var(--blue); text-decoration: underline; }
+.latest-news-copy p { margin-top: .7rem; font-size: .95rem; }
+@media (max-width: 46rem) {
+  .latest-news-grid { grid-template-columns: 1fr; }
+  .latest-news-note { min-height: 11rem; aspect-ratio: 2.1; }
+  .latest-news-media img { aspect-ratio: 2.1; }
+}
